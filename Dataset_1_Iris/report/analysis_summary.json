@@ -1,0 +1,207 @@
+{
+  "dataset_id": "Dataset_1_Iris",
+  "title": "Iris Flower Measurements",
+  "folder": "/Users/sunilchilumula/Documents/Playground/Data_Analytics_Project/Dataset_1_Iris",
+  "report": "/Users/sunilchilumula/Documents/Playground/Data_Analytics_Project/Dataset_1_Iris/report/Dataset_1_Iris_Report.pdf",
+  "original_profile": {
+    "dataset": "Iris Flower Measurements",
+    "source_file": "1) iris.csv",
+    "shape": [
+      150,
+      5
+    ],
+    "columns": [
+      "sepal_length",
+      "sepal_width",
+      "petal_length",
+      "petal_width",
+      "species"
+    ],
+    "data_types": {
+      "sepal_length": "float64",
+      "sepal_width": "float64",
+      "petal_length": "float64",
+      "petal_width": "float64",
+      "species": "str"
+    },
+    "memory_bytes": 14732,
+    "memory_megabytes": 0.014,
+    "missing_by_column": {
+      "sepal_length": 0,
+      "sepal_width": 0,
+      "petal_length": 0,
+      "petal_width": 0,
+      "species": 0
+    },
+    "total_missing": 0,
+    "duplicate_rows": 3,
+    "target_variable": "species",
+    "recommended_analysis": [
+      "Classification",
+      "Clustering"
+    ]
+  },
+  "cleaned_profile": {
+    "dataset": "Iris Flower Measurements",
+    "source_file": "1) iris.csv",
+    "shape": [
+      147,
+      5
+    ],
+    "columns": [
+      "sepal_length",
+      "sepal_width",
+      "petal_length",
+      "petal_width",
+      "species"
+    ],
+    "data_types": {
+      "sepal_length": "float64",
+      "sepal_width": "float64",
+      "petal_length": "float64",
+      "petal_width": "float64",
+      "species": "string"
+    },
+    "memory_bytes": 14444,
+    "memory_megabytes": 0.014,
+    "missing_by_column": {
+      "sepal_length": 0,
+      "sepal_width": 0,
+      "petal_length": 0,
+      "petal_width": 0,
+      "species": 0
+    },
+    "total_missing": 0,
+    "duplicate_rows": 0,
+    "target_variable": "species",
+    "recommended_analysis": [
+      "Classification",
+      "Clustering"
+    ]
+  },
+  "cleaning": {
+    "initial_rows": 150,
+    "initial_columns": 5,
+    "dropped_unnecessary_columns": [],
+    "standardized_text_columns": [
+      "species"
+    ],
+    "converted_date_columns": [],
+    "duplicates_removed": 3,
+    "missing_before_imputation": {},
+    "missing_after_imputation": 0,
+    "outlier_method": "IQR winsorization on eligible feature columns",
+    "outlier_values_capped": 4,
+    "categorical_encoding": "Semantic labels retained in cleaned data; OneHotEncoder used inside ML pipelines.",
+    "final_rows": 147,
+    "final_columns": 5
+  },
+  "model_results": [
+    {
+      "type": "Classification",
+      "train_rows": 117,
+      "test_rows": 30,
+      "models": [
+        {
+          "model": "Random Forest",
+          "accuracy": 0.9666666666666667,
+          "precision_weighted": 0.9696969696969696,
+          "recall_weighted": 0.9666666666666667,
+          "f1_weighted": 0.9665831244778613,
+          "best_parameters": "{\"model__max_depth\": null, \"model__min_samples_leaf\": 3}"
+        },
+        {
+          "model": "Logistic Regression",
+          "accuracy": 0.9333333333333333,
+          "precision_weighted": 0.9333333333333333,
+          "recall_weighted": 0.9333333333333333,
+          "f1_weighted": 0.9333333333333333,
+          "best_parameters": "{\"model__C\": 0.5}"
+        },
+        {
+          "model": "Decision Tree",
+          "accuracy": 0.9333333333333333,
+          "precision_weighted": 0.9333333333333333,
+          "recall_weighted": 0.9333333333333333,
+          "f1_weighted": 0.9333333333333333,
+          "best_parameters": "{\"model__max_depth\": 5, \"model__min_samples_leaf\": 1}"
+        }
+      ],
+      "recommended_model": "Random Forest",
+      "selection_metric": "Weighted F1"
+    },
+    {
+      "type": "Clustering",
+      "selected_k": 2,
+      "silhouette_score": 0.5789587579542532,
+      "k_evaluation": [
+        {
+          "k": 2,
+          "inertia": 220.53545255302714,
+          "silhouette": 0.5789587579542532
+        },
+        {
+          "k": 3,
+          "inertia": 136.86582323648304,
+          "silhouette": 0.4593380543676457
+        },
+        {
+          "k": 4,
+          "inertia": 110.95207701076669,
+          "silhouette": 0.41835188364407216
+        },
+        {
+          "k": 5,
+          "inertia": 88.64426428646115,
+          "silhouette": 0.3464689087702551
+        },
+        {
+          "k": 6,
+          "inertia": 77.91665408164096,
+          "silhouette": 0.3249187943392987
+        },
+        {
+          "k": 7,
+          "inertia": 69.42430379982586,
+          "silhouette": 0.3288985042409207
+        },
+        {
+          "k": 8,
+          "inertia": 60.87849566394517,
+          "silhouette": 0.34391707472912275
+        }
+      ],
+      "cluster_profiles": [
+        {
+          "cluster": 0,
+          "sepal_length": 5.010416666666667,
+          "sepal_width": 3.419791666666667,
+          "petal_length": 1.4625000000000001,
+          "petal_width": 0.25,
+          "count": 48
+        },
+        {
+          "cluster": 1,
+          "sepal_length": 6.266666666666667,
+          "sepal_width": 2.8742424242424245,
+          "petal_length": 4.904040404040404,
+          "petal_width": 1.6737373737373735,
+          "count": 99
+        }
+      ]
+    }
+  ],
+  "insights": [
+    "The cleaned dataset contains 147 rows and 5 columns.",
+    "No missing values remain after cleaning (0 total).",
+    "The target or focal field is 'species'.",
+    "sepal_length has a median of 5.80 and an interquartile range of 1.30.",
+    "sepal_width has a median of 3.00 and an interquartile range of 0.50.",
+    "petal_length has a median of 4.40 and an interquartile range of 3.50.",
+    "petal_width has a median of 1.30 and an interquartile range of 1.50.",
+    "'versicolor' is the leading species category, representing 34.0% of rows.",
+    "The strongest numeric linear relationship is petal_length vs petal_width (r=0.962).",
+    "Random Forest is recommended by weighted F1 on the holdout set.",
+    "K-Means selected 2 clusters with silhouette 0.579."
+  ]
+}

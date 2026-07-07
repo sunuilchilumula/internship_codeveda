@@ -1,0 +1,107 @@
+[
+  {
+    "title": "Histogram: sepal_length",
+    "file": "01_histogram.png",
+    "what_it_shows": "Frequency and density of sepal_length.",
+    "business_insight": "The median is 5.80; the central 50% spans 5.10-6.40.",
+    "recommendation": "Use robust ranges and monitor observations near the tails."
+  },
+  {
+    "title": "Boxplots of numeric variables",
+    "file": "02_boxplot.png",
+    "what_it_shows": "Relative spread, skew and remaining extremes after IQR treatment.",
+    "business_insight": "Features have different dispersion patterns even after standardization.",
+    "recommendation": "Use scaling in distance-based models and retain outlier monitoring."
+  },
+  {
+    "title": "Distribution plot: sepal_length",
+    "file": "03_distribution_plot.png",
+    "what_it_shows": "Smoothed density with mean and median reference lines.",
+    "business_insight": "Mean-minus-median equals 0.06, which indicates the direction of skew.",
+    "recommendation": "Prefer median-based benchmarks when the distribution is asymmetric."
+  },
+  {
+    "title": "Scatterplot: sepal_width versus sepal_length",
+    "file": "04_scatterplot.png",
+    "what_it_shows": "Relationship between sepal_length and sepal_width by species.",
+    "business_insight": "Their Pearson correlation is -0.110.",
+    "recommendation": "Investigate nonlinear segments or groups before using the relationship operationally."
+  },
+  {
+    "title": "Correlation heatmap",
+    "file": "05_correlation_heatmap.png",
+    "what_it_shows": "Direction and strength of linear relationships among numeric variables.",
+    "business_insight": "The strongest pair is petal_length / petal_width (r=0.962).",
+    "recommendation": "Avoid placing near-duplicate features together in an unregularized model."
+  },
+  {
+    "title": "Pairplot",
+    "file": "06_pairplot.png",
+    "what_it_shows": "Pairwise distributions and relationships for up to four numeric features.",
+    "business_insight": "Visible clusters, slopes and overlap reveal which variables may be predictive.",
+    "recommendation": "Prioritize clearly separated or strongly associated variables for modeling."
+  },
+  {
+    "title": "Bar/count plot: species",
+    "file": "07_bar_countplot.png",
+    "what_it_shows": "Record counts for the most common categories.",
+    "business_insight": "The leading category is versicolor with 50 rows.",
+    "recommendation": "Account for category imbalance when comparing outcomes or training models."
+  },
+  {
+    "title": "Pie chart: species",
+    "file": "08_pie_chart.png",
+    "what_it_shows": "Share of observations across leading categories.",
+    "business_insight": "The largest slice represents 34.0% of rows.",
+    "recommendation": "Use rates as well as raw totals when category sizes differ."
+  },
+  {
+    "title": "Line chart: sepal_length",
+    "file": "09_line_chart.png",
+    "what_it_shows": "Rolling sequence of sepal_length by row order.",
+    "business_insight": "The line makes broad movement and turning points easier to detect.",
+    "recommendation": "Investigate sustained shifts before treating them as stable trends."
+  },
+  {
+    "title": "Logistic Regression confusion matrix",
+    "file": "ml_confusion_logistic_regression.png",
+    "what_it_shows": "Correct and incorrect predictions for every target class.",
+    "business_insight": "Weighted F1 is 0.933 and accuracy is 0.933.",
+    "recommendation": "Review the largest off-diagonal cells before deployment."
+  },
+  {
+    "title": "Decision Tree confusion matrix",
+    "file": "ml_confusion_decision_tree.png",
+    "what_it_shows": "Correct and incorrect predictions for every target class.",
+    "business_insight": "Weighted F1 is 0.933 and accuracy is 0.933.",
+    "recommendation": "Review the largest off-diagonal cells before deployment."
+  },
+  {
+    "title": "Random Forest confusion matrix",
+    "file": "ml_confusion_random_forest.png",
+    "what_it_shows": "Correct and incorrect predictions for every target class.",
+    "business_insight": "Weighted F1 is 0.967 and accuracy is 0.967.",
+    "recommendation": "Review the largest off-diagonal cells before deployment."
+  },
+  {
+    "title": "ROC curve",
+    "file": "ml_roc_curve.png",
+    "what_it_shows": "Discrimination performance of the recommended Random Forest across thresholds.",
+    "business_insight": "Curves farther above the diagonal indicate more reliable ranking.",
+    "recommendation": "Select an operating threshold based on the business cost of false positives and negatives."
+  },
+  {
+    "title": "Elbow method",
+    "file": "ml_clustering_elbow.png",
+    "what_it_shows": "Within-cluster inertia as K increases.",
+    "business_insight": "Inertia falls with K, while the elbow indicates diminishing returns.",
+    "recommendation": "Balance compactness with a segment count that stakeholders can act on."
+  },
+  {
+    "title": "Cluster visualization",
+    "file": "ml_cluster_visualization.png",
+    "what_it_shows": "Two-dimensional PCA view of standardized K-Means segments.",
+    "business_insight": "K=2 gives the best silhouette score (0.579).",
+    "recommendation": "Name segments from their profile table and validate usefulness with domain owners."
+  }
+]

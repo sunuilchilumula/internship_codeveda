@@ -1,0 +1,17 @@
+{
+  "initial_rows": 150,
+  "initial_columns": 5,
+  "dropped_unnecessary_columns": [],
+  "standardized_text_columns": [
+    "species"
+  ],
+  "converted_date_columns": [],
+  "duplicates_removed": 3,
+  "missing_before_imputation": {},
+  "missing_after_imputation": 0,
+  "outlier_method": "IQR winsorization on eligible feature columns",
+  "outlier_values_capped": 4,
+  "categorical_encoding": "Semantic labels retained in cleaned data; OneHotEncoder used inside ML pipelines.",
+  "final_rows": 147,
+  "final_columns": 5
+}

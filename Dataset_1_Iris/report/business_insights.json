@@ -1,0 +1,13 @@
+[
+  "The cleaned dataset contains 147 rows and 5 columns.",
+  "No missing values remain after cleaning (0 total).",
+  "The target or focal field is 'species'.",
+  "sepal_length has a median of 5.80 and an interquartile range of 1.30.",
+  "sepal_width has a median of 3.00 and an interquartile range of 0.50.",
+  "petal_length has a median of 4.40 and an interquartile range of 3.50.",
+  "petal_width has a median of 1.30 and an interquartile range of 1.50.",
+  "'versicolor' is the leading species category, representing 34.0% of rows.",
+  "The strongest numeric linear relationship is petal_length vs petal_width (r=0.962).",
+  "Random Forest is recommended by weighted F1 on the holdout set.",
+  "K-Means selected 2 clusters with silhouette 0.579."
+]

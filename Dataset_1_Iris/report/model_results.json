@@ -1,0 +1,95 @@
+[
+  {
+    "type": "Classification",
+    "train_rows": 117,
+    "test_rows": 30,
+    "models": [
+      {
+        "model": "Random Forest",
+        "accuracy": 0.9666666666666667,
+        "precision_weighted": 0.9696969696969696,
+        "recall_weighted": 0.9666666666666667,
+        "f1_weighted": 0.9665831244778613,
+        "best_parameters": "{\"model__max_depth\": null, \"model__min_samples_leaf\": 3}"
+      },
+      {
+        "model": "Logistic Regression",
+        "accuracy": 0.9333333333333333,
+        "precision_weighted": 0.9333333333333333,
+        "recall_weighted": 0.9333333333333333,
+        "f1_weighted": 0.9333333333333333,
+        "best_parameters": "{\"model__C\": 0.5}"
+      },
+      {
+        "model": "Decision Tree",
+        "accuracy": 0.9333333333333333,
+        "precision_weighted": 0.9333333333333333,
+        "recall_weighted": 0.9333333333333333,
+        "f1_weighted": 0.9333333333333333,
+        "best_parameters": "{\"model__max_depth\": 5, \"model__min_samples_leaf\": 1}"
+      }
+    ],
+    "recommended_model": "Random Forest",
+    "selection_metric": "Weighted F1"
+  },
+  {
+    "type": "Clustering",
+    "selected_k": 2,
+    "silhouette_score": 0.5789587579542532,
+    "k_evaluation": [
+      {
+        "k": 2,
+        "inertia": 220.53545255302714,
+        "silhouette": 0.5789587579542532
+      },
+      {
+        "k": 3,
+        "inertia": 136.86582323648304,
+        "silhouette": 0.4593380543676457
+      },
+      {
+        "k": 4,
+        "inertia": 110.95207701076669,
+        "silhouette": 0.41835188364407216
+      },
+      {
+        "k": 5,
+        "inertia": 88.64426428646115,
+        "silhouette": 0.3464689087702551
+      },
+      {
+        "k": 6,
+        "inertia": 77.91665408164096,
+        "silhouette": 0.3249187943392987
+      },
+      {
+        "k": 7,
+        "inertia": 69.42430379982586,
+        "silhouette": 0.3288985042409207
+      },
+      {
+        "k": 8,
+        "inertia": 60.87849566394517,
+        "silhouette": 0.34391707472912275
+      }
+    ],
+    "cluster_profiles": [
+      {
+        "cluster": 0,
+        "sepal_length": 5.010416666666667,
+        "sepal_width": 3.419791666666667,
+        "petal_length": 1.4625000000000001,
+        "petal_width": 0.25,
+        "count": 48
+      },
+      {
+        "cluster": 1,
+        "sepal_length": 6.266666666666667,
+        "sepal_width": 2.8742424242424245,
+        "petal_length": 4.904040404040404,
+        "petal_width": 1.6737373737373735,
+        "count": 99
+      }
+    ]
+  }
+]
